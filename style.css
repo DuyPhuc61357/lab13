@@ -1,0 +1,27 @@
+body {
+  padding-top: 3rem;
+}
+
+.carousel-item {
+  height: 32rem;
+}
+
+.carousel-item .container {
+  padding-top: 20rem;
+}
+
+.bg-img1 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url(https://512pixels.net/downloads/macos-wallpapers/10-6-Server.jpg);
+}
+.bg-img2 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url(https://512pixels.net/downloads/macos-wallpapers/10-9.jpg);
+}
+.bg-img3 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url(https://512pixels.net/downloads/macos-wallpapers/10-11.jpg);
+}
